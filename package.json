@@ -1,0 +1,24 @@
+{
+  "name": "slt-js",
+  "version": "0.1.0",
+  "description": "Reference SLT transpiler for localized JavaScript keywords (ES/FR/IT).",
+  "main": "slt-js.js",
+  "bin": {
+    "slt-js": "slt-js.js"
+  },
+  "scripts": {
+    "build": "echo \"No build step (reference tool)\"",
+    "test": "node test/run-tests.js"
+  },
+  "keywords": [
+    "slt",
+    "localization",
+    "javascript",
+    "transpiler"
+  ],
+  "author": "kaNdii smiShsMoSh",
+  "license": "MIT",
+  "engines": {
+    "node": ">=14"
+  }
+}
