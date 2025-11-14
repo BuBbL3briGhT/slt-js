@@ -1,6 +1,6 @@
 {
   "name": "slt-js",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Reference SLT transpiler for localized JavaScript keywords (ES/FR/IT).",
   "main": "slt-js.js",
   "bin": {

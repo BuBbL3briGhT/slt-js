@@ -1,0 +1,1 @@
+document.getElementById('i').oninput=e=>{document.getElementById('o').textContent=e.target.value};
