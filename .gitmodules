@@ -1,0 +1,7 @@
+[submodule "bable-plugin"]
+	path = bable-plugin
+  url = https://github.com/BuBbL3briGhT/slt-bable-plugin.git
+
+[submodule "acorn-plugin"]
+	path = acorn-plugin
+	url = https://github.com/BuBbL3briGhT/slt-acorn-plugin.git
